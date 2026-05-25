@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junior Video Editor Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+
+        p {
+            color: #cfcfcf;
+        }
+
+        .hero {
+            background: linear-gradient(to bottom right, #111, #000);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            align-items: center;
+        }
+
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #999;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #fff;
+            color: #000;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            border: 1px solid #444;
+            color: #fff;
+        }
+
+        .btn-secondary:hover {
+            background: #111;
+        }
+
+        .hero video {
+            width: 100%;
+            border-radius: 20px;
+            border: 1px solid #222;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .skill-card {
+            background: #111;
+            border: 1px solid #222;
+            padding: 20px;
+            border-radius: 16px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .project-card {
+            background: #0a0a0a;
+            border: 1px solid #222;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-card video {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content h3 {
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            max-width: 700px;
+            margin: 20px auto 40px;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .section-title {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div>
+                <p class="subtitle">Junior Video Editor</p>
+                <h1>Crafting Stories Through Motion & Editing</h1>
+                <p>
+                    Passionate video editor specializing in social media edits,
+                    YouTube content, cinematic transitions, sound syncing, and storytelling.
+                    Focused on creating engaging visual experiences that capture attention.
+                </p>
+
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+
+            <div>
+                <video controls autoplay muted loop>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p>
+                I am a creative junior video editor with experience in editing short-form and long-form content for social media, brands, and online creators. Skilled in Adobe Premiere Pro, After Effects, CapCut, and basic motion graphics. I focus on creating visually appealing edits with strong storytelling, clean transitions, and engaging pacing.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">Adobe Premiere Pro</div>
+                <div class="skill-card">After Effects</div>
+                <div class="skill-card">CapCut</div>
+                <div class="skill-card">Color Correction</div>
+                <div class="skill-card">Motion Graphics</div>
+                <div class="skill-card">Audio Syncing</div>
+                <div class="skill-card">Transitions</div>
+                <div class="skill-card">Storytelling</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p>A collection of video editing projects and creative reels.</p>
+
+            <div class="portfolio-grid">
+
+                <div class="project-card">
+                    <video controls>
+                        <source src="vid1.mp4" type="video/mp4">
+                    </video>
+
+                    <div class="project-content">
+                        <h3>Social Media Promo Edit</h3>
+                        <p>
+                            Short-form promotional video edited for Instagram and TikTok campaigns with smooth transitions, captions, and sound design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <video controls>
+                        <source src="vid2.mp4" type="video/mp4">
+                    </video>
+
+                    <div class="project-content">
+                        <h3>YouTube Vlog Highlights</h3>
+                        <p>
+                            Edited engaging vlog highlights with pacing, music syncing, cinematic cuts, and color correction for YouTube creators.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <video controls>
+                        <source src="vid3.mp4" type="video/mp4">
+                    </video>
+
+                    <div class="project-content">
+                        <h3>Corporate Brand Reel</h3>
+                        <p>
+                            Created a clean and professional brand showcase reel with motion graphics, transitions, and audio enhancement.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p>
+                Available for freelance projects, social media editing, YouTube content editing, promotional videos, and creative collaborations.
+            </p>
+
+            <div class="btn-group" style="justify-content:center;">
+                <a href="mailto:your@email.com" class="btn btn-primary">Email Me</a>
+                <a href="#" class="btn btn-secondary">Instagram</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
